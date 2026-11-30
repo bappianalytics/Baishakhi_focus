@@ -1,0 +1,24 @@
+{
+  "name": "Baishakhi Das Focus Timer",
+  "short_name": "Focus",
+  "description": "Focus timer, daily routine, book notes and BCS / bank job prep.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EEF3EF",
+  "theme_color": "#006A4E",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
